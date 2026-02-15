@@ -1,16 +1,17 @@
-## Hi there 👋
+# Halo semua! 👋
 
-<!--
-**vinawidiasari/vinawidiasari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Perkenalkan, saya Vina Widiasari.
 
-Here are some ideas to get you started:
+Saya memiliki minat di bidang Data Science, Matematika, dan Pengembangan Software.
+Saat ini sedang aktif mengembangkan kemampuan dalam analisis data, pemodelan matematika, serta pemrograman.
+Beberapa tools yang sering digunakan:
+* Excel
+* C++
+* MySQL
+* Maple
+* Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Saya juga sedang mendalami jalur Data Science dan terus membangun portofolio melalui berbagai proyek dan pembelajaran mandiri.
+Jika tertarik untuk terhubung atau berdiskusi, silakan kunjungi profil [LinkedIn](https://www.linkedin.com/vina-widiasari/) saya.
+
+Terima kasih sudah berkunjung! 🚀
